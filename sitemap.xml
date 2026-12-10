@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://kuspol12-hash.github.io/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://kuspol12-hash.github.io/images/og.jpg</image:loc>
+      <image:title>형제한우 한우 모둠</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://kuspol12-hash.github.io/images/plates.jpg</image:loc>
+      <image:title>형제한우 부위별 모둠</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://kuspol12-hash.github.io/images/doenjang.jpg</image:loc>
+      <image:title>무쇠된장찌개</image:title>
+    </image:image>
+  </url>
+</urlset>
