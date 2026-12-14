@@ -77,10 +77,12 @@
     "https://kuspol12-hash.github.io/images/cuts.jpg",
     "https://kuspol12-hash.github.io/images/doenjang.jpg",
     "https://kuspol12-hash.github.io/images/cut-buchae.jpg",
+    "https://kuspol12-hash.github.io/images/cut-buchae-2.jpg",
     "https://kuspol12-hash.github.io/images/cut-salchisal.jpg",
     "https://kuspol12-hash.github.io/images/cut-kkotdeungsim-1.jpg",
     "https://kuspol12-hash.github.io/images/cut-kkotdeungsim-2.jpg",
-    "https://kuspol12-hash.github.io/images/cut-chaekkeut.jpg"
+    "https://kuspol12-hash.github.io/images/cut-chaekkeut.jpg",
+    "https://kuspol12-hash.github.io/images/cut-jebichuri.jpg"
   ],
   "sameAs": [
     "https://m.place.naver.com/restaurant/2097714964/home",
@@ -265,8 +267,8 @@
     border-top:1px solid var(--line);
     background:linear-gradient(180deg,#171310 0%,var(--bg) 100%);
   }
-  .cut-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
-  .cut{margin:0;position:relative;border-radius:14px;overflow:hidden;background:#000;aspect-ratio:3/4;border:1px solid var(--line)}
+  .cut-grid{display:flex;flex-wrap:wrap;justify-content:center;gap:14px}
+  .cut{margin:0;position:relative;border-radius:14px;overflow:hidden;background:#000;aspect-ratio:3/4;border:1px solid var(--line);flex:0 1 calc((100% - 42px)/4)}
   .cut img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
   .cut:hover img{transform:scale(1.04)}
   .cut figcaption{
@@ -339,7 +341,7 @@
     .loc,.reserve .wrap{grid-template-columns:1fr}
     .gallery{grid-template-columns:repeat(2,1fr)}
     .gallery figure.wide{grid-column:span 2}
-    .cut-grid{grid-template-columns:repeat(3,1fr)}
+    .cut{flex:0 1 calc((100% - 28px)/3)}
   }
   @media (max-width:720px){
     body{font-size:16px}
@@ -352,7 +354,8 @@
     .feature-grid{grid-template-columns:1fr}
     .gallery{grid-template-columns:1fr}
     .gallery figure,.gallery figure.wide{grid-column:auto;aspect-ratio:4/3}
-    .cut-grid{grid-template-columns:repeat(2,1fr);gap:10px}
+    .cut-grid{gap:10px}
+    .cut{flex:0 1 calc((100% - 10px)/2)}
     .cut .nm{font-size:14px}
     footer{padding-bottom:112px}
     .mobile-bar{
@@ -498,6 +501,10 @@
           <figcaption><span class="nm">한우 부채살</span><span class="sub">100g</span></figcaption>
         </figure>
         <figure class="cut">
+          <img src="images/cut-buchae-2.jpg" width="900" height="1200" loading="lazy" alt="한우 부채살 100g (한 접시 가득 담은 부채살)">
+          <figcaption><span class="nm">한우 부채살</span><span class="sub">100g</span></figcaption>
+        </figure>
+        <figure class="cut">
           <img src="images/cut-salchisal.jpg" width="900" height="1200" loading="lazy" alt="한우 살치살 100g">
           <figcaption><span class="nm">한우 살치살</span><span class="sub">100g</span></figcaption>
         </figure>
@@ -512,6 +519,10 @@
         <figure class="cut">
           <img src="images/cut-chaekkeut.jpg" width="900" height="1200" loading="lazy" alt="한우 채끝등심 100g">
           <figcaption><span class="nm">한우 채끝등심</span><span class="sub">100g</span></figcaption>
+        </figure>
+        <figure class="cut">
+          <img src="images/cut-jebichuri.jpg" width="900" height="1200" loading="lazy" alt="한우 제비추리 100g">
+          <figcaption><span class="nm">한우 제비추리</span><span class="sub">100g</span></figcaption>
         </figure>
       </div>
     </div>
