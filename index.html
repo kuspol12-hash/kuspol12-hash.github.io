@@ -82,7 +82,11 @@
     "https://kuspol12-hash.github.io/images/cut-kkotdeungsim-1.jpg",
     "https://kuspol12-hash.github.io/images/cut-kkotdeungsim-2.jpg",
     "https://kuspol12-hash.github.io/images/cut-chaekkeut.jpg",
-    "https://kuspol12-hash.github.io/images/cut-jebichuri.jpg"
+    "https://kuspol12-hash.github.io/images/cut-jebichuri.jpg",
+    "https://kuspol12-hash.github.io/images/modum-1.jpg",
+    "https://kuspol12-hash.github.io/images/modum-2.jpg",
+    "https://kuspol12-hash.github.io/images/modum-3.jpg",
+    "https://kuspol12-hash.github.io/images/modum-4.jpg"
   ],
   "sameAs": [
     "https://m.place.naver.com/restaurant/2097714964/home",
@@ -288,6 +292,12 @@
     position:absolute;left:0;right:0;bottom:0;padding:26px 16px 12px;font-size:13.5px;color:#f2ece1;
     background:linear-gradient(180deg,rgba(0,0,0,0) 0%,rgba(0,0,0,.72) 100%);
   }
+  /* 한우 모둠 */
+  .gallery-sub{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px;margin:38px 0 14px;font-size:19px;font-weight:800;letter-spacing:-.01em}
+  .gallery-sub small{font-size:13.5px;font-weight:500;color:var(--muted);letter-spacing:0}
+  .gallery-modum{grid-template-columns:repeat(2,1fr)}
+  .gallery-modum figure{aspect-ratio:4/3}
+  .gallery-modum figure.tall{aspect-ratio:3/4}
 
   /* 위치 */
   .loc{display:grid;grid-template-columns:1.1fr .9fr;gap:32px;align-items:start}
@@ -355,6 +365,8 @@
     .feature-grid{grid-template-columns:1fr}
     .gallery{grid-template-columns:1fr}
     .gallery figure,.gallery figure.wide{grid-column:auto;aspect-ratio:4/3}
+    .gallery-modum figure,.gallery-modum figure.tall{aspect-ratio:4/3}
+    .gallery-sub{margin-top:30px;font-size:17.5px}
     .cut-grid{gap:10px}
     .cut{flex:0 1 calc((100% - 10px)/2)}
     .cut .nm{font-size:14px}
@@ -621,6 +633,26 @@
         <figure>
           <img src="images/hero.jpg" width="1086" height="1448" loading="lazy" alt="한우 꽃등심과 채끝등심">
           <figcaption>꽃등심 · 채끝등심</figcaption>
+        </figure>
+      </div>
+
+      <h3 class="gallery-sub"><span>한우 모둠</span><small>여러 부위를 손질해 접시에 담아 올리는 형제한우 모둠</small></h3>
+      <div class="gallery gallery-modum">
+        <figure>
+          <img src="images/modum-1.jpg" width="1000" height="750" loading="lazy" alt="여러 부위의 한우를 담아 낸 모둠 접시 (근접 촬영)">
+          <figcaption>한우 모둠 · 여러 부위를 담은 접시</figcaption>
+        </figure>
+        <figure>
+          <img src="images/modum-2.jpg" width="1000" height="750" loading="lazy" alt="한우 모둠을 수북이 담아 낸 한 접시">
+          <figcaption>한우 모둠 · 한 접시 가득</figcaption>
+        </figure>
+        <figure class="tall">
+          <img src="images/modum-3.jpg" width="864" height="1152" loading="lazy" alt="여러 접시에 담아 낸 한우 모둠">
+          <figcaption>한우 모둠 · 여러 접시</figcaption>
+        </figure>
+        <figure class="tall">
+          <img src="images/modum-4.jpg" width="864" height="1152" loading="lazy" alt="여섯 접시에 담아 낸 한우 모둠">
+          <figcaption>한우 모둠 · 여섯 접시</figcaption>
         </figure>
       </div>
     </div>
